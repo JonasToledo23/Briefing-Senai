@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexusPlay - Gamer Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Roboto&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Roboto', sans-serif;
+        background-color: #0a0a0a;
+        color: white;
+    }
+
+    /* HEADER */
+    header {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px 60px;
+        background-color: #000;
+        align-items: center;
+        border-bottom: 1px solid #0ff;
+    }
+
+    .logo {
+        font-family: 'Orbitron', sans-serif;
+        font-size: 24px;
+        color: #0ff;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #0ff;
+    }
+
+    /* BANNER */
+    .banner {
+        display: flex;
+        align-items: center;
+        padding: 60px;
+    }
+
+    .banner img {
+        width: 50%;
+        border-radius: 10px;
+    }
+
+    .banner-text {
+        padding: 40px;
+    }
+
+    .banner h1 {
+        font-family: 'Orbitron', sans-serif;
+        font-size: 40px;
+        color: #0ff;
+    }
+
+    .btn {
+        background: linear-gradient(90deg, #00f0ff, #007bff);
+        border: none;
+        padding: 12px 25px;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 15px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 10px #0ff;
+    }
+
+    /* DESTAQUE */
+    .highlight {
+        background: linear-gradient(90deg, #001f3f, #003366);
+        text-align: center;
+        padding: 25px;
+        margin: 40px;
+        border-radius: 10px;
+    }
+
+    /* PRODUTOS */
+    .products {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        padding: 20px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        background-color: #111;
+        border-radius: 10px;
+        width: 200px;
+        text-align: center;
+        padding: 15px;
+        transition: 0.3s;
+        border: 1px solid #222;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 0 15px #0ff;
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    /* NOVIDADES */
+    .news {
+        display: flex;
+        padding: 60px;
+        align-items: center;
+    }
+
+    .news img {
+        width: 45%;
+        border-radius: 10px;
+    }
+
+    .news-text {
+        padding: 40px;
+    }
+
+    /* FOOTER */
+    footer {
+        background-color: #000;
+        text-align: center;
+        padding: 30px;
+        margin-top: 40px;
+        border-top: 1px solid #0ff;
+    }
+
+    footer img {
+        width: 100px;
+        margin-top: 10px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🎮 NexusPlay</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Produtos</a>
+        <a href="#">Categorias</a>
+        <a href="#">Contato</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <img src="https://images.unsplash.com/photo-1605902711622-cfb43c4437d1">
+    <div class="banner-text">
+        <h1>Seu Setup Gamer Começa Aqui</h1>
+        <p>Performance, estilo e tecnologia para jogadores exigentes.</p>
+        <button class="btn">Explorar Produtos</button>
+    </div>
+</section>
+
+<div class="highlight">
+    <h2>🔥 Produtos em Destaque</h2>
+    <p>Equipamentos de alta performance para elevar seu jogo.</p>
+</div>
+
+<section class="products">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7">
+        <h3>Headset Pro</h3>
+        <p>R$ 299</p>
+        <button class="btn">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6">
+        <h3>Teclado RGB</h3>
+        <p>R$ 399</p>
+        <button class="btn">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf">
+        <h3>Mouse Gamer</h3>
+        <p>R$ 199</p>
+        <button class="btn">Comprar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db">
+        <h3>Controle Pro</h3>
+        <p>R$ 349</p>
+        <button class="btn">Comprar</button>
+    </div>
+</section>
+
+<section class="news">
+    <div class="news-text">
+        <h2>🚀 Lançamentos</h2>
+        <p>Fique por dentro das novidades e upgrades do mundo gamer.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420">
+</section>
+
+<footer>
+    <p>Contato: contato@nexusplay.com</p>
+    <p>Siga-nos: Instagram | Facebook</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Senai_logo_2020.svg">
+</footer>
+
+</body>
+</html>
